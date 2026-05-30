@@ -6,10 +6,11 @@
     <RootNamespace>QQFileClassifier</RootNamespace>
     <AssemblyName>QQFileClassifier</AssemblyName>
   </PropertyGroup>
+  <!-- 编译前: 取消注释并填入你的 MyQQApi.dll 路径
   <ItemGroup>
-    <!-- 引用 MyQQ 框架 SDK -->
     <Reference Include="MyQQApi">
       <HintPath>..\..\bin\MyQQApi.dll</HintPath>
     </Reference>
   </ItemGroup>
+  -->
 </Project>
