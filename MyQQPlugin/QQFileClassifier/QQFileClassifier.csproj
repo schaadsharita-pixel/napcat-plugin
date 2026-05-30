@@ -5,7 +5,5 @@
     <Nullable>enable</Nullable>
     <RootNamespace>QQFileClassifier</RootNamespace>
     <AssemblyName>QQFileClassifier</AssemblyName>
-    <!-- 允许非托管导出 -->
-    <EnableDynamicLoading>true</EnableDynamicLoading>
   </PropertyGroup>
 </Project>

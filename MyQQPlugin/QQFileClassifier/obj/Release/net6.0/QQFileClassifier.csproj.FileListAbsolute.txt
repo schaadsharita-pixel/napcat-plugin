@@ -1,0 +1,12 @@
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\bin\Release\net6.0\QQFileClassifier.deps.json
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\bin\Release\net6.0\QQFileClassifier.dll
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\bin\Release\net6.0\QQFileClassifier.pdb
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.csproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.dll
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\refint\QQFileClassifier.dll
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\QQFileClassifier.pdb
+C:\Users\Administrator\Desktop\NapCat.Shell.Windows.OneKey\MyQQPlugin\QQFileClassifier\obj\Release\net6.0\ref\QQFileClassifier.dll
