@@ -5,12 +5,7 @@
     <Nullable>enable</Nullable>
     <RootNamespace>QQFileClassifier</RootNamespace>
     <AssemblyName>QQFileClassifier</AssemblyName>
+    <!-- 允许非托管导出 -->
+    <EnableDynamicLoading>true</EnableDynamicLoading>
   </PropertyGroup>
-  <!-- 编译前: 取消注释并填入你的 MyQQApi.dll 路径
-  <ItemGroup>
-    <Reference Include="MyQQApi">
-      <HintPath>..\..\bin\MyQQApi.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-  -->
 </Project>
