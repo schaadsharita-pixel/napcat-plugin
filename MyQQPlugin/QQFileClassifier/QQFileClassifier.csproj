@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>QQFileClassifier</RootNamespace>
+    <AssemblyName>QQFileClassifier</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- 引用 MyQQ 框架 SDK -->
+    <Reference Include="MyQQApi">
+      <HintPath>..\..\bin\MyQQApi.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+</Project>
